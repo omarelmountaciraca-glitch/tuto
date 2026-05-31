@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dev.journal — Tech & Code</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="logo">dev<span>.</span>journal</div>
+    <ul class="nav-links">
+      <li><a href="#">Articles</a></li>
+      <li><a href="#">Projets</a></li>
+      <li><a href="#">À propos</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <button class="nav-cta">Newsletter →</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-wrapper">
+    <div class="hero">
+      <div class="hero-text">
+        <div class="hero-tag">
+          <span class="dot"></span>
+          Nouveau post disponible
+        </div>
+        <h1>Code,<br><em>craft</em> &<br>curiosité.</h1>
+        <p>Un blog sur le développement logiciel, l'architecture, les outils du quotidien — et tout ce qu'on apprend en construisant.</p>
+        <div class="hero-btns">
+          <button class="btn-primary">Lire les articles</button>
+          <button class="btn-ghost">À propos →</button>
+        </div>
+      </div>
+      <div class="hero-code">
+        <div class="code-dots">● ● ●</div>
+        <div class="code-block">
+          <span class="c-purple">const</span> <span class="c-blue">blog</span> <span class="c-muted">= {</span><br>
+          &nbsp;&nbsp;<span class="c-green">auteur</span>: <span class="c-yellow">"Toi"</span>,<br>
+          &nbsp;&nbsp;<span class="c-green">sujets</span>: [<span class="c-yellow">"JS"</span>, <span class="c-yellow">"Rust"</span>, <span class="c-yellow">"AI"</span>],<br>
+          &nbsp;&nbsp;<span class="c-green">fréquence</span>: <span class="c-yellow">"hebdo"</span>,<br>
+          &nbsp;&nbsp;<span class="c-green">passion</span>: <span class="c-purple">true</span><br>
+          <span class="c-muted">}</span>
+        </div>
+        <div class="code-result">▶ blog.publish() — succès ✓</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ARTICLES RÉCENTS -->
+  <section class="section">
+    <div class="section-header">
+      <div class="section-title">Articles récents <span>// les dernières publications</span></div>
+      <a href="#" class="see-all">Voir tout →</a>
+    </div>
+    <div class="featured-grid">
+      <!-- Article principal -->
+      <div class="card-main">
+        <div class="card-img">
+          <div class="card-img-label">TS</div>
+          <div class="card-img-icon">⚡</div>
+        </div>
+        <div class="card-body">
+          <span class="tag">TYPESCRIPT</span>
+          <h2>Pourquoi j'ai migré tout mon stack vers TypeScript strict</h2>
+          <p>Retour d'expérience après 6 mois de refactoring — les douleurs, les surprises et les gains concrets sur la maintenabilité.</p>
+          <div class="card-meta">
+            <span>📅 28 mai 2026</span>
+            <span>⏱ 8 min de lecture</span>
+          </div>
+        </div>
+      </div>
+      <!-- Articles secondaires -->
+      <div class="card-side">
+        <div class="card-sm">
+          <div class="card-sm-icon">🦀</div>
+          <div class="card-sm-body">
+            <h3>Mon premier projet en Rust — retour honnête</h3>
+            <p>Ce que j'aurais voulu savoir avant de commencer.</p>
+            <div class="meta">RUST · 12 mai 2026 · 6 min</div>
+          </div>
+        </div>
+        <div class="card-sm">
+          <div class="card-sm-icon">🤖</div>
+          <div class="card-sm-body">
+            <h3>Intégrer des LLMs dans une app sans se perdre</h3>
+            <p>Architecture, coûts et pièges à éviter dès le départ.</p>
+            <div class="meta">AI / DEV · 5 mai 2026 · 10 min</div>
+          </div>
+        </div>
+        <div class="card-sm">
+          <div class="card-sm-icon">🐳</div>
+          <div class="card-sm-body">
+            <h3>Docker Compose en production : ce que j'ai appris</h3>
+            <p>Spoiler : c'est à la fois plus simple et plus risqué qu'on croit.</p>
+            <div class="meta">DEVOPS · 22 avr. 2026 · 7 min</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- THÈMES -->
+  <section class="section">
+    <div class="section-header">
+      <div class="section-title">Thèmes <span>// naviguer par sujet</span></div>
+    </div>
+    <div class="topics-grid">
+      <div class="topic-card">
+        <div class="topic-icon">🌐</div>
+        <h4>Web & Frontend</h4>
+        <p>14 articles</p>
+      </div>
+      <div class="topic-card">
+        <div class="topic-icon">⚙️</div>
+        <h4>Backend & API</h4>
+        <p>11 articles</p>
+      </div>
+      <div class="topic-card">
+        <div class="topic-icon">🤖</div>
+        <h4>IA & LLMs</h4>
+        <p>8 articles</p>
+      </div>
+      <div class="topic-card">
+        <div class="topic-icon">🛠️</div>
+        <h4>Outils & Workflow</h4>
+        <p>9 articles</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <div class="newsletter-wrapper">
+    <div class="newsletter">
+      <div class="nl-glow"></div>
+      <h3>Reste dans la boucle.</h3>
+      <p>Un email par semaine. Un article, un outil, une idée. Pas de spam — jamais.</p>
+      <div class="nl-form">
+        <input type="email" placeholder="ton@email.com">
+        <button>S'abonner →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 dev.journal — fait avec ☕ et trop de tabs ouverts</p>
+    <div class="footer-links">
+      <a href="#">GitHub</a>
+      <a href="#">Twitter</a>
+      <a href="#">RSS</a>
+    </div>
+  </footer>
+
+</body>
+</html>
